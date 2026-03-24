@@ -1,0 +1,32 @@
+biblioteca = {}
+
+
+def adicionar_livro(id_unico, titulo, autor):
+  
+    biblioteca[id_unico] = {
+        "titulo": titulo,
+        "autor": autor
+    }
+    print(f"Livro '{titulo}' cadastrado com sucesso!")
+
+
+def buscar_livro(id_procurado):
+  
+    if id_procurado in biblioteca:
+        livro = biblioteca[id_procurado]
+        return f"Encontrado! Título: {livro['titulo']} | Autor: {livro['autor']}"
+    else:
+        return "Erro: Livro não encontrado em nossa biblioteca. Tente novamente!.\n"
+
+adicionar_livro(1, "O Alquimista", "Paulo Coelho")
+adicionar_livro(2, "O Menino do Pijama Listrado", "John Boyne")
+adicionar_livro(3, "Dom Casmurro", "Machado de Assis")
+adicionar_livro(4, "Vidas Secas", "Graciliano Ramos")
+adicionar_livro(5, "A Menina que Roubava Livros", "Markus Zusak")
+adicionar_livro(6, "O Nome da Rosa", "Umberto Eco")
+adicionar_livro(7, "A Culpa é das Estrelas", "John Green")
+
+print(f"Bom dia! Sejam bem-vindos à biblioteca.")
+id_usuario = int(input("Por favor, digite o código do livro desejado. Temos atualmente 7 livros disponíveis.\n"))
+resultado = buscar_livro(id_usuario)
+print(resultado)
