@@ -9,7 +9,7 @@ def adicionar_livro(id_unico, titulo, autor):
     }
     print(f"Livro '{titulo}' cadastrado com sucesso!")
 
-
+ 
 def buscar_livro(id_procurado):
   
     if id_procurado in biblioteca:
